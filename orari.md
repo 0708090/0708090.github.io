@@ -10,4 +10,4 @@ permalink: /turni
 |-------|-----|------------|
 | 27 | Andrea  | Alessio   |
 | Li    | 30  | Designer   |
-| Wang  | 28  | Product Manager |
+| Wang  | 28  | Product |
